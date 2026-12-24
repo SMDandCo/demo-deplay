@@ -1,10 +1,4 @@
+aiohttp
 pytz
 python-dotenv
 wzgram
-
-Flask
-aiohttp
-gunicorn
-Jinja2
-werkzeug
-itsdangerous
